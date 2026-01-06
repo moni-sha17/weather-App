@@ -8,7 +8,7 @@ function getWeatherByCity() {
         return;
     }
 
-    fetch(`https://api.openweathermap.org/data/2.5/weather?q=Chennai&appid=da5b03b05eac0015ad06039b688d86fe&units=metric`)
+    fetch(``)
         .then(response => {
             if (!response.ok) throw new Error("City not found or API key invalid");
             return response.json();
